@@ -4,7 +4,7 @@
 
 - **`main`**: 실제 서비스가 배포되는 기준 브랜치 (안정적인 상태 유지)
 - **`dev`**: 다음 출시 버전을 대비하여 개발하는 브랜치
-- **`feat/{기능명}`**: 새로운 기능을 개발하는 브랜치 (예: `feature/login`, `feature/product-list`)
+- **`feat/{기능명}`**: 새로운 기능을 개발하는 브랜치 (예: `feat/login`, `feat/product-list`)
 - **`fix/{버그명}`**: 버그를 수정하는 브랜치 (예: `fix/header-typo`)
 
 **작업 흐름 (Workflow)**
