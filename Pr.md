@@ -1,5 +1,16 @@
 # Pull Request (PR) 규칙
 
+## PR 생성 전 필수 작업 (dev 브랜치 병합)
+PR을 생성하기 전에 반드시 원격 저장소의 최신 `dev` 브랜치 내용을 현재 작업 중인 브랜치로 병합(Merge)하여 충돌(Conflict)을 미리 해결해야 합니다. 
+작업을 마친 후 아래 명령어를 순서대로 실행해 주세요.
+
+```bash
+git checkout dev
+git pull origin dev
+git checkout 작업한브랜치명
+git merge dev
+```
+
 **PR 생성 및 머지(Merge) 조건**
 1. PR 제목은 커밋 컨벤션과 동일하게 작성합니다. (예: `feat: 장바구니 UI 구현`)
 2. PR 본문에는 아래의 템플릿을 채워주세요.
