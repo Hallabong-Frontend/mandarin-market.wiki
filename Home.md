@@ -5,6 +5,6 @@
 
 ## 목차 (Index)
 1. [Git Branch 전략](https://github.com/Hallabong-Frontend/mandarin-market/wiki/Branch)
-2. [Commit 컨벤션](링크-주소)
-3. [Pull Request (PR) 규칙](링크-주소)
-4. [팀원 역할 및 진행 상황](링크-주소)
+2. [Commit 컨벤션](https://github.com/Hallabong-Frontend/mandarin-market/wiki/Commit)
+3. [Pull Request (PR) 규칙](https://github.com/Hallabong-Frontend/mandarin-market/wiki/Pr)
+4. [팀원 역할 및 진행 상황](https://github.com/Hallabong-Frontend/mandarin-market/wiki/Role)
